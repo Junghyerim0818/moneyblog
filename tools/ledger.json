@@ -23,7 +23,8 @@
     "네 마녀의 날(선물·옵션 동시만기)",
     "점도표(dot plot)",
     "내부통제 중대한 취약점(material weakness)",
-    "자사주 매입·소각(share buyback)"
+    "자사주 매입·소각(share buyback)",
+    "기대인플레이션(inflation expectations)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -180,6 +181,11 @@
       "date": "2026-12-09",
       "type": "수요일 전일 마감",
       "slug": "market-2026-12-09"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "목요일 전일 마감",
+      "slug": "market-2026-12-10"
     }
   ],
   "tax_posts": [
