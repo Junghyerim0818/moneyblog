@@ -24,7 +24,8 @@
     "점도표(dot plot)",
     "내부통제 중대한 취약점(material weakness)",
     "자사주 매입·소각(share buyback)",
-    "기대인플레이션(inflation expectations)"
+    "기대인플레이션(inflation expectations)",
+    "네오클라우드(neocloud)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -186,6 +187,11 @@
       "date": "2026-12-10",
       "type": "목요일 전일 마감",
       "slug": "market-2026-12-10"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "금요일 전일 마감",
+      "slug": "market-2026-12-11"
     }
   ],
   "tax_posts": [
@@ -366,6 +372,14 @@
       "items": [
         "다비오 청약 12/9~10",
         "인터엑스 청약 12/9~10"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "type": "청약 체크",
+      "slug": "ipo-subscription-2026-12-11",
+      "items": [
+        "데스틴파워 청약 12/11·14"
       ]
     }
   ]
