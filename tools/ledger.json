@@ -28,7 +28,8 @@
     "네오클라우드(neocloud)",
     "프로그램 매매(차익·비차익거래)",
     "생산자물가지수(PPI)",
-    "산타랠리(Santa Claus rally)"
+    "산타랠리(Santa Claus rally)",
+    "양자내성암호(PQC)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -210,6 +211,11 @@
       "date": "2026-12-14",
       "type": "월요일 주간 일정",
       "slug": "market-2026-12-14"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "화요일 전일 마감",
+      "slug": "market-2026-12-15"
     }
   ],
   "tax_posts": [
