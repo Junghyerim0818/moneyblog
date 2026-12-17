@@ -31,7 +31,8 @@
     "산타랠리(Santa Claus rally)",
     "양자내성암호(PQC)",
     "순이자마진(NIM)",
-    "소매판매(retail sales·근원 소매판매)"
+    "소매판매(retail sales·근원 소매판매)",
+    "피크아웃(peak-out)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -228,6 +229,11 @@
       "date": "2026-12-17",
       "type": "목요일 전일 마감",
       "slug": "market-2026-12-17"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "금요일 전일 마감",
+      "slug": "market-2026-12-18"
     }
   ],
   "tax_posts": [
