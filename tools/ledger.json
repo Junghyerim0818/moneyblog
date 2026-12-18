@@ -32,7 +32,8 @@
     "양자내성암호(PQC)",
     "순이자마진(NIM)",
     "소매판매(retail sales·근원 소매판매)",
-    "피크아웃(peak-out)"
+    "피크아웃(peak-out)",
+    "택스 로스 셀링(tax-loss selling·세금 손실 매도)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -234,6 +235,11 @@
       "date": "2026-12-18",
       "type": "금요일 전일 마감",
       "slug": "market-2026-12-18"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "토요일 전일 마감",
+      "slug": "market-2026-12-19"
     }
   ],
   "tax_posts": [
