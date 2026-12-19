@@ -33,7 +33,8 @@
     "순이자마진(NIM)",
     "소매판매(retail sales·근원 소매판매)",
     "피크아웃(peak-out)",
-    "택스 로스 셀링(tax-loss selling·세금 손실 매도)"
+    "택스 로스 셀링(tax-loss selling·세금 손실 매도)",
+    "배당락(ex-dividend·연말 배당락일)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -240,6 +241,11 @@
       "date": "2026-12-19",
       "type": "토요일 전일 마감",
       "slug": "market-2026-12-19"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "일요일 주간 정리",
+      "slug": "market-2026-12-20"
     }
   ],
   "tax_posts": [
