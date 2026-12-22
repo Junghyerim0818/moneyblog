@@ -36,7 +36,8 @@
     "택스 로스 셀링(tax-loss selling·세금 손실 매도)",
     "배당락(ex-dividend·연말 배당락일)",
     "저PBR 기업 공표(저PBR 명단)",
-    "지수 편입(index inclusion·나스닥100 정기변경)"
+    "지수 편입(index inclusion·나스닥100 정기변경)",
+    "수출통제(export control·미 반도체 수출통제법)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -258,6 +259,11 @@
       "date": "2026-12-22",
       "type": "화요일 전일 마감",
       "slug": "market-2026-12-22"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "수요일 전일 마감",
+      "slug": "market-2026-12-23"
     }
   ],
   "tax_posts": [
