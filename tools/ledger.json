@@ -37,7 +37,8 @@
     "배당락(ex-dividend·연말 배당락일)",
     "저PBR 기업 공표(저PBR 명단)",
     "지수 편입(index inclusion·나스닥100 정기변경)",
-    "수출통제(export control·미 반도체 수출통제법)"
+    "수출통제(export control·미 반도체 수출통제법)",
+    "무역 휴전(trade truce·미중 관세 휴전 연장)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -264,6 +265,11 @@
       "date": "2026-12-23",
       "type": "수요일 전일 마감",
       "slug": "market-2026-12-23"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "목요일 전일 마감",
+      "slug": "market-2026-12-24"
     }
   ],
   "tax_posts": [
