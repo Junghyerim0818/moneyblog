@@ -38,7 +38,8 @@
     "저PBR 기업 공표(저PBR 명단)",
     "지수 편입(index inclusion·나스닥100 정기변경)",
     "수출통제(export control·미 반도체 수출통제법)",
-    "무역 휴전(trade truce·미중 관세 휴전 연장)"
+    "무역 휴전(trade truce·미중 관세 휴전 연장)",
+    "ADR(미국주식예탁증서·SK하이닉스 ADR 괴리율)"
   ],
   "econ_terms_basics": [
     "기준금리",
@@ -270,6 +271,11 @@
       "date": "2026-12-24",
       "type": "목요일 전일 마감",
       "slug": "market-2026-12-24"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "금요일 전일 마감(성탄절 휴장)",
+      "slug": "market-2026-12-25"
     }
   ],
   "tax_posts": [
